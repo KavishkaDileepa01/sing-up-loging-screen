@@ -1,4 +1,4 @@
-# Sign Up / Login Screen
+# sing-up-loging-screen
 
 A modern, responsive login and registration UI with a split-panel design, smooth slide animations, and social login buttons.
 
